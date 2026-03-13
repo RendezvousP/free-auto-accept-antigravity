@@ -53,6 +53,16 @@ class IPCServer {
                         }
                     });
                 }
+            } else if (path === '/ag-auto.js') {
+                const fs = require('fs');
+                const scriptPath = require('path').join(__dirname, 'ag-auto.js');
+                if (fs.existsSync(scriptPath)) {
+                    res.writeHead(200, { 'Content-Type': 'application/javascript' });
+                    res.end(fs.readFileSync(scriptPath));
+                } else {
+                    res.writeHead(404);
+                    res.end();
+                }
             } else if (path === '/ag-status') {
                 res.writeHead(200, { 'Content-Type': 'application/json' });
                 res.end(JSON.stringify({ config: this.config, stats: this.stats }));
