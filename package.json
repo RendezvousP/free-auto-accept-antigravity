@@ -1,0 +1,38 @@
+{
+	"name": "quantum-dashboard",
+	"displayName": "Free Auto Accept",
+	"description": "Premium Quantum Dashboard for Antigravity - Ultimate Automation",
+	"version": "9.9.12",
+	"publisher": "antigravity",
+	"engines": {
+		"vscode": "^1.75.0"
+	},
+	"activationEvents": [
+		"onStartupFinished"
+	],
+	"main": "./extension.js",
+	"contributes": {
+		"commands": [
+			{
+				"command": "free-auto-accept.toggle",
+				"title": "Free Auto Accept: Toggle"
+			},
+			{
+				"command": "free-auto-accept.relaunch",
+				"title": "Free Auto Accept: Relaunch"
+			},
+			{
+				"command": "free-auto-accept.openSettings",
+				"title": "Free Auto Accept: Open Dashboard"
+			}
+		]
+	},
+	"dependencies": {
+		"ws": "^8.13.0"
+	},
+	"__metadata": {
+		"installedTimestamp": 1773437754750,
+		"targetPlatform": "undefined",
+		"size": 7479
+	}
+}
