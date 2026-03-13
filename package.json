@@ -1,0 +1,18 @@
+{
+    "name": "free-auto-accept",
+    "displayName": "Free Auto Accept",
+    "description": "Unrestricted Auto Accept for Antigravity - Premium Quantum Dashboard Edition",
+    "version": "9.9.12",
+    "publisher": "AntigravityUser",
+    "engines": { "vscode": "^1.75.0" },
+    "activationEvents": [ "onStartupFinished" ],
+    "main": "./extension.js",
+    "contributes": {
+        "commands": [
+            { "command": "free-auto-accept.toggle", "title": "Free Auto Accept: Toggle" },
+            { "command": "free-auto-accept.relaunch", "title": "Free Auto Accept: Relaunch" },
+            { "command": "free-auto-accept.openSettings", "title": "AG: Open Quantum Dashboard" }
+        ]
+    },
+    "dependencies": { "ws": "^8.13.0" }
+}
